@@ -34,3 +34,25 @@ const G = {
 };
 const ALIAS={"uae":"United Arab Emirates","emirates":"United Arab Emirates","sa":"South Africa","rsa":"South Africa"};
 const FACT={"South Africa":"South Africa has three capital cities: Pretoria, Cape Town and Bloemfontein.","Zimbabwe":"Victoria Falls is known locally as Mosi-oa-Tunya, “the smoke that thunders”.","Kenya":"More than a million wildebeest cross the Maasai Mara each year in the Great Migration.","Egypt":"The Great Pyramid of Giza was the tallest human-made structure on Earth for thousands of years.","Morocco":"The old medina of Fes is one of the largest car-free urban areas in the world.","France":"France is one of the most visited countries in the world.","Japan":"Japan is made up of more than 6,000 islands.","United Arab Emirates":"Dubai’s Burj Khalifa is the tallest building in the world."};
+/* Your own photos. Put files in the images folder, then add a line like:
+   "Kenya":"images/kenya.jpg",  (country banner)   "Nairobi":"images/nairobi.jpg",  (city card) */
+const MY={
+};
+/* Top 5 places per country: [name, city, short description] */
+const TOP={
+"South Africa":[["Table Mountain","Cape Town","Flat-topped mountain with a cable car, hiking trails and sweeping city views."],["Kruger National Park","Kruger area","One of Africa’s best-known safari parks and home to the Big Five."],["Robben Island","Cape Town","The island prison where Nelson Mandela was held; tours leave from the V&A Waterfront."],["Apartheid Museum","Johannesburg","Powerful museum telling the story of apartheid and the struggle against it."],["Cape Point","Cape Town","Dramatic cliffs and trails at the tip of the Cape Peninsula."]],
+"Zimbabwe":[["Victoria Falls","Victoria Falls","One of the world’s largest waterfalls, on the Zambezi River."],["Hwange National Park","Hwange","Zimbabwe’s largest national park, famous for its elephants."],["Matobo Hills","Bulawayo","Granite hills with rock paintings and wildlife."],["Great Zimbabwe","Masvingo","Ruins of a medieval stone city."],["Lake Kariba","Kariba","A huge lake for houseboats, fishing and sunsets."]],
+"Kenya":[["Maasai Mara National Reserve","Maasai Mara","Top safari reserve and the stage of the Great Migration."],["Amboseli National Park","Amboseli","Elephant herds with Mount Kilimanjaro behind them."],["Nairobi National Park","Nairobi","A wildlife park on the edge of the capital."],["Fort Jesus","Mombasa","16th-century Portuguese fort and UNESCO World Heritage Site."],["Diani Beach","South coast","White-sand beach south of Mombasa."]],
+"Egypt":[["Giza pyramid complex","Cairo","The Great Pyramid, the Sphinx and their neighbours."],["Karnak","Luxor","A vast temple complex with towering columns."],["Valley of the Kings","Luxor","Royal tombs of the pharaohs."],["Abu Simbel temples","Aswan","Giant rock temples carved for Ramesses II."],["Khan el-Khalili","Cairo","Historic bazaar for spices, lamps and souvenirs."]],
+"Morocco":[["Jemaa el-Fnaa","Marrakech","The famous square that fills with food stalls and performers at night."],["Fes el-Bali","Fes","The old walled medina and a maze of lanes."],["Hassan II Mosque","Casablanca","Huge mosque on the Atlantic coast."],["Chefchaouen","Chefchaouen","The blue-washed mountain town."],["Erg Chebbi","Merzouga","Giant Sahara dunes for camel treks and desert camps."]],
+"France":[["Eiffel Tower","Paris","The iron landmark and symbol of Paris."],["Louvre","Paris","The world’s most visited art museum, home to the Mona Lisa."],["Mont-Saint-Michel","Normandy","A medieval abbey on a tidal island."],["Promenade des Anglais","Nice","Seafront walk along the Mediterranean."],["Palace of Versailles","Versailles","The grand royal palace and gardens near Paris."]],
+"Japan":[["Fushimi Inari Shrine","Kyoto","Thousands of red torii gates up a forested hill."],["Senso-ji","Tokyo","Tokyo’s oldest temple, in Asakusa."],["Itsukushima Shrine","Miyajima","The shrine with the famous floating gate."],["Osaka Castle","Osaka","A reconstructed castle set in a large park."],["Kinkaku-ji","Kyoto","The Golden Pavilion beside a mirror pond."]],
+"United Arab Emirates":[["Burj Khalifa","Dubai","The world’s tallest building, with an observation deck."],["Sheikh Zayed Grand Mosque","Abu Dhabi","Marble mosque that can hold tens of thousands of worshippers."],["Louvre Abu Dhabi","Abu Dhabi","Art museum under a lacy silver dome."],["The Dubai Mall","Dubai","Giant mall with an aquarium and the fountain show."],["Palm Jumeirah","Dubai","Palm-shaped artificial island with beaches and resorts."]]};
+/* Site photos. Put image files in the images folder, then fill these in.
+   hero:    the big background photo behind the top banner on every page
+   gallery: extra photos shown on the home page, as ["file","caption"] */
+const SITE={
+  hero:"",   // e.g. "images/hero.jpg"
+  gallery:[  // e.g. ["images/beach.jpg","Beach in Durban"],
+  ]
+};
